@@ -1,5 +1,3 @@
-# APRESENTAÇÃO
-Nosso Projetos de narrativa sera baseado do jogo "Carmen Sandiego".O tema da nossa historia vai fala dos memes onde 
 
 # Nome do projeto:
 
@@ -13,7 +11,7 @@ Sobrevivência
 
 Conceito do jogo:
 
-Objetivo do jogo e sobreviver contra os inimigos que vão parecer no caminho.
+Objetivo do jogo e sobreviver contra os inimigos que vão parecer no caminho.e achar a rota qual você consiga sair vivo.
 
 ## Atividades a se fazer:
 
